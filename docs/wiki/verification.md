@@ -32,3 +32,9 @@ Python으로 로컬 Markdown 6개를 UTF-8로 읽고 검사했다. 상대 링크
 - 공개 저장소의 테스트와 배포 작업이 성공했다. 테스트 27개를 통과한 뒤 `public/`을 게시했다. [GitHub Actions 실행](https://github.com/kjk0189-boop/folded-rooms/actions/runs/52474897128)
 - 외부 HTTPS에서 게임, 핵심 JavaScript, 매니페스트, 서비스 워커가 모두 HTTP 200을 응답했다. [공개 플레이 주소](https://kjk0189-boop.github.io/folded-rooms/)
 - 공개 주소를 Chrome에서 열어 14개 스테이지가 표시되고 이동, 첫 튜토리얼 완료, 되돌리기가 동작하는 것을 확인했다. 서비스 워커가 `/folded-rooms/` 범위로 활성화됐고 네트워크를 끊고 다시 열었을 때 튜토리얼 진행이 복원됐다.
+
+## 2026-12-30 / Studio KWONYC 홈페이지 연결
+
+- 서버가 정상화된 뒤 홈페이지 변경 커밋 `bd626c2`의 정적 파일을 운영에 적용했다. 활성 정적 릴리스는 `20261230T000112Z-bd626c2`다. [홈페이지 변경 커밋](https://github.com/kjk0189-boop/Studio_KwonyC/commit/bd626c2)
+- 외부 HTTPS에서 홈과 작업의 게임 카드, 미리보기 이미지, 디자인 파일이 배포본과 일치했다. 소개·블로그·차추천도 HTTP 200으로 응답했다.
+- 브라우저에서 작업 페이지의 플레이 버튼을 눌러 겹겹의 방 게임판과 14개 스테이지 표시를 확인했다. [Studio KWONYC 게임 카드](https://studiokwonyc.com/work/#folded-rooms)

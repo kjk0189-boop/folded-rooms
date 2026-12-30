@@ -4,7 +4,7 @@
 
 - 게임 코드와 위키는 Studio KWONYC 계정의 공개 저장소에 있다. [folded-rooms](https://github.com/kjk0189-boop/folded-rooms)
 - 게임은 GitHub Pages 프로젝트 경로로 제공한다. [겹겹의 방](https://kjk0189-boop.github.io/folded-rooms/)
-- Studio KWONYC 홈페이지와 작업 목록에서는 같은 플레이 주소를 사용한다. [Studio KWONYC 작업](https://studiokwonyc.com/work/)
+- Studio KWONYC의 홈과 작업 목록에 게임 카드가 공개되어 있다. 카드의 플레이 버튼은 같은 GitHub Pages 주소를 연다. [Studio KWONYC 게임 카드](https://studiokwonyc.com/work/#folded-rooms)
 
 ## GitHub Pages 갱신
 
